@@ -6,5 +6,5 @@ Welcome to the packrat.mod wiki!
 * Pattern matching
 * Parsing PEG Grammar
 * Generating a Parser
-* Parsing CSV data
+* [[Parsing CSV data]]
 * Parsing JSON data
