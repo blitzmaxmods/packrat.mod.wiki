@@ -1,0 +1,10 @@
+Welcome to the packrat.mod wiki!
+
+**Contents**
+* [[Installation]]
+* [[PEG Syntax]]
+* Pattern matching
+* Parsing PEG Grammar
+* Generating a Parser
+* Parsing CSV data
+* Parsing JSON data
