@@ -1,6 +1,7 @@
 Welcome to the packrat.mod wiki!
 
 **Contents**
+* [[Project Milestones]]
 * [[Installation]]
 * [[PEG Syntax]]
 * Pattern matching
