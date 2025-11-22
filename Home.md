@@ -8,3 +8,9 @@ Welcome to the packrat.mod wiki!
 * Generating a Parser
 * [[Parsing CSV data]]
 * Parsing JSON data
+* packrat.peg
+  * [[CreateParserFromPEG()]]
+  * [[GetParser()]]
+  * [[RegisterParser()]] :construction: **NOT IMPLEMENTED**
+
+
