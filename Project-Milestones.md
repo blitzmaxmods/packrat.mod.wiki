@@ -12,10 +12,12 @@
 # Modules
 | MODULE | STATUS | RELEASE | NOTES |
 |----|----|----|----|
-| packrat.patterns  | :white_check_mark: | BETA  | Done |
-| packrat.parser    | :construction:     | ALPHA | Not feature complete (Error recovery) |
+| packrat.abnf      | :white_check_mark: | BETA  | Further testing required |
 | packrat.generator | :beetle:           | BETA  | Done |
-| packrat.peg       | :construction:     | APLHA | Not feature complete |
+| packrat.macros    | :white_check_mark: | BETA  | Done |
+| packrat.parser    | :construction:     | ALPHA | Not feature complete (Error recovery) |
+| packrat.peg       | :construction:     | ALPHA | Not feature complete |
+| packrat.regex     | :beetle:           | PRE-ALPHA | Not feature complete |
 
 # Utilities
 | FILENAME | STATUS | RELEASE | NOTES |
@@ -30,6 +32,7 @@
 * Parser error handling is not working correctly; this is an issue with LABEL
 * Review "kind" in TParseNode.new() - Do we still need it?
 * Review "depth" in TPattern.getMatch() and Matcher() - Do we still need them?
+* Negative ranges do not work RANGE( "^0-9" ) - See packrat.regex
 
 # Things to do & Known bugs
 * Source file headers
