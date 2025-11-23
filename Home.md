@@ -15,6 +15,7 @@ Welcome to the packrat.mod wiki!
   * [[CreateParserFromPEG()]]
   * [[GetParser()]]
   * [[RegisterParser()]] :construction: **NOT IMPLEMENTED**
+  * [[RegisterGrammar()]] :construction: **NOT IMPLEMENTED**
 
 
 
