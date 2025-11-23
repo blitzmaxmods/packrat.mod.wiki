@@ -13,7 +13,8 @@ Welcome to the packrat.mod wiki!
   * [[getGrammarABNF()]]
 * packrat.peg
   * [[CreateParserFromPEG()]]
-  * [[GetParser()]]
+  * [[GetGrammar()]] :construction: **NOT IMPLEMENTED**
+  * [[GetParser()]] :construction:
   * [[RegisterParser()]] :construction: **NOT IMPLEMENTED**
   * [[RegisterGrammar()]] :construction: **NOT IMPLEMENTED**
 
