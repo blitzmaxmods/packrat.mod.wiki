@@ -10,7 +10,7 @@ Welcome to the packrat.mod wiki!
 * [[Parsing CSV data]]
 * Parsing JSON data
 * packrat.abnf
-  * [[getABNF()]]
+  * [[getGrammarABNF()]]
 * packrat.peg
   * [[CreateParserFromPEG()]]
   * [[GetParser()]]
