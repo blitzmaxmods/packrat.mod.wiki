@@ -9,14 +9,42 @@ Welcome to the packrat.mod wiki!
 * Generating a Parser
 * [[Parsing CSV data]]
 * Parsing JSON data
-* packrat.abnf
+* **packrat.abnf:**
   * [[getGrammarABNF()]]
-* packrat.peg
+* **packrat.generator:** :construction: **PRE-ALPHA**
+* **packrat.macros:**
+  * ANDPRED()
+  * ANY()
+  * CAPTURE()
+  * CHARSET()
+  * CHOICE()
+  * ERROR()
+  * GROUP()
+  * LABEL()
+  * LITERAL()
+  * NONTERMINAL()
+  * NOTPRED()
+  * ONEORMORE()
+  * OPTIONAL()
+  * RANGE()
+  * READUNTIL() :beetle:
+  * SEQUENCE()
+  * SYMBOL()
+  * ZEROORMORE()
+* **packrat.parser:**
+  * TGrammar
+  * TMatchResult
+  * TPackratParser
+  * TParseNode
+  * TParseTree
+  * TPattern
+* **packrat.peg:** :construction: **ALPHA**
   * [[CreateParserFromPEG()]]
   * [[GetGrammar()]] :construction: **NOT IMPLEMENTED**
   * [[GetParser()]] :construction:
   * [[RegisterGrammar()]] :construction: **NOT IMPLEMENTED**
   * [[RegisterParser()]] :construction: **NOT IMPLEMENTED**
-
+* **packrat.regex:**
+  * [[getGrammarREGEX()]] :🐛: **ALPHA**
 
 
